@@ -12,6 +12,9 @@
 - name: Install Dev Spaces operator and CheCluster
   ansible.builtin.include_tasks: devspaces_operator.yml
 
+- name: Install Namespace Configuration Operator
+  ansible.builtin.include_tasks: namespaces_operator.yml
+
 - name: Install Showroom
   ansible.builtin.include_tasks: showroom.yml
 
